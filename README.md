@@ -4,5 +4,5 @@ InputKMG es una herramienta de código abierto que permite detectar eventos de e
 
 ## Avances
 
-Se han añadido las funciones que detectan los eventos tanto del teclado como del mouse, falta pulir un par de detalles
-para que quede listo. Próximamente se añadirán los eventos de mando.
+Se detectan los eventos tanto de teclado como del ratón, aunque aún falta retocar un par de cosas. Próximamente
+se añadirán los eventos de mando.
